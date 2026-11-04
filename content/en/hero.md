@@ -1,7 +1,7 @@
 # Hi, I'm Jimmy Lemus
 _Azure · GCP · OCI_
 
-Public cloud administrator
+IT infraestructure administrator
 
 I design services that keep running even when I am not around: automated, backed up and ready to recover on their own.
 
