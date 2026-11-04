@@ -1,7 +1,7 @@
-# Hola, soy Jimmy Lemus
+# Hola, soy Jimms Lemus Avila
 _Azure · GCP · OCI_
 
-Administrador de nubes públicas
+Administrador infraestructura de TI.
 
 Diseño servicios que siguen funcionando aunque yo no esté: automatizados, respaldados y listos para recuperarse solos.
 
