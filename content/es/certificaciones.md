@@ -10,7 +10,7 @@ _Microsoft · agosto 2023_
 _Intelligent Training · agosto 2017_
 
 ## AZ-400 DevOps Solutions {now}
-_Microsoft · en curso_
+_Microsoft · Diciembre 2026
 
 ## ITIL Foundation V3
 _CCTI · octubre 2015_
